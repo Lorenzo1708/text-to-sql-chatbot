@@ -1,0 +1,4 @@
+.venv/
+.vscode/
+app/text-to-sql-chatbot-170800-def0797f094c.json
+.env
